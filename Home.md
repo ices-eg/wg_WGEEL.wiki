@@ -20,9 +20,9 @@ Five tables can be rendered as map, as part of their postgis geometry structure.
 
 # Data structure
 
-The data corresponding to stock indicators, catch, aquaculture are stored in the datawg.t_eelstock_eel table.
-The data corresponding to data series, e.g. time series of recruitment or silver eel production are stored in the t_dataseries_dat table.
-The description of the series themselves (site, unit, type of effort...) are all stored in the **t_series_ser** table
+The data corresponding to stock indicators, catch, aquaculture are stored in the **datawg.t_eelstock_eel** table.
+The data corresponding to data series, e.g. time series of recruitment or silver eel production are stored in the **datawg.t_dataseries_dat** table.
+The description of the series themselves (site, unit, type of effort...) are all stored in the **datawg.t_series_ser** table
 
 ![physical diagram v1.0](https://cloud.githubusercontent.com/assets/26055877/23749736/ebdc4b8a-04c9-11e7-8b19-9e54c07002b5.PNG)
 **Physical Diagram for the dbeel database**
