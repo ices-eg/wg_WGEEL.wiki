@@ -8,7 +8,10 @@ Five tables can be rendered as map, as part of their postgis geometry structure.
 
 ![The tr_emusplit_ems showing divisions (in Red) in some of the emus](https://cloud.githubusercontent.com/assets/26055877/23750084/97e13cb4-04cb-11e7-8c9f-dcc1a55dad4c.png)
 
-(4-5) ICES Areas (or FAO codes). The tr_faoareas was built from the shape downloaded in FAO, and the ref.tr_ices_ecoregions is also available from ICES.
+(4-5) ICES Areas (or FAO codes). The **tr_faoareas** was built using ICES division level, and the **ref.tr_ices_ecoregions** is also provided as it could provide a more suitable cut for wgeel. 
+
+![ICES Ecoregions](https://cloud.githubusercontent.com/assets/26055877/23750764/c31b6866-04ce-11e7-8a97-7f3068061367.png)
+
 # Data structure
 
 The data corresponding to stock indicators, catch, aquaculture are stored in the datawg.t_eelstock_eel table.
