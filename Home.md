@@ -1,13 +1,14 @@
 # Tables and maps
-Four tables can be rendered as map, as part of their postgis geometry structure.
-The first is the **tr_countries_cou** table. This table contains a column for country order which corresponds to the order  which the wgeel follows to produce tables. It also contains the identification of the country as used by wgeel (ISO2-two letter names) and the ISO3 code (three letter names).
+Five tables can be rendered as map, as part of their postgis geometry structure.
+(1) **tr_countries_cou** table. This table contains a column for country order which corresponds to the order  which the wgeel follows to produce tables. It also contains the identification of the country as used by wgeel (ISO2-two letter names) and the ISO3 code (three letter names).
 
 ![map of countries sorted by order as used by wgeel](https://cloud.githubusercontent.com/assets/26055877/23749491/b2f443b4-04c8-11e7-8044-6637e2e5a9dc.PNG)
 
-The second and third are the tables for the emus. **The tr_emu_emu** table contains a table of all eel management units(EMUs) as extracted from the wise layer. One EMU can be part of two countries (e.g. IE_Norw) in which case two lines will be present in the emu table, one for each country. Another table the **tr_emusplit_ems** adds more detail, as some EMUs can flow in two differents seas, or belong to different RBDs. For instance the Atlantic and the Mediterranean. For EU countries for which a wise layer was available, those will correspond to different lines and different polygon geometries.
+(2-3)  Eel managment unit (EMU) tables. **The tr_emu_emu** table contains a table of all eel management units (EMUs) as extracted from the wise layer. One EMU can be part of two countries (e.g. IE_Norw) in which case two lines will be present in the emu table, one for each country. Another table the **tr_emusplit_ems** adds more detail, as some EMUs can flow in two differents seas, or belong to different RBDs. For instance the Atlantic and the Mediterranean. For EU countries for which a wise layer was available, those will correspond to different lines and different polygon geometries.
 
 ![The tr_emusplit_ems showing divisions (in Red) in some of the emus](https://cloud.githubusercontent.com/assets/26055877/23750084/97e13cb4-04cb-11e7-8c9f-dcc1a55dad4c.png)
 
+(4-5) ICES Areas (or FAO codes). The tr_faoareas was built from the shape downloaded in FAO, and the ref.tr_ices_ecoregions is also available from ICES.
 # Data structure
 
 The data corresponding to stock indicators, catch, aquaculture are stored in the datawg.t_eelstock_eel table.
