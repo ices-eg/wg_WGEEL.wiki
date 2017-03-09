@@ -13,7 +13,7 @@ Five tables can be rendered as map, as part of their postgis geometry structure.
 (4-5) ICES Areas (or FAO codes). The **tr_faoareas** was built using ICES division level, and the **ref.tr_ices_ecoregions** is also provided as it could provide a more suitable cut for wgeel. 
 
 ![ICES Ecoregions](https://cloud.githubusercontent.com/assets/26055877/23750764/c31b6866-04ce-11e7-8a97-7f3068061367.png)
-**ref.tr_emusplit_ems**
+**ref.tr_ecoregion**
 
 # Data structure
 
