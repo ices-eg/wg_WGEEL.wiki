@@ -15,6 +15,9 @@ Five tables can be rendered as map, as part of their postgis geometry structure.
 ![ICES Ecoregions](https://cloud.githubusercontent.com/assets/26055877/23750764/c31b6866-04ce-11e7-8a97-7f3068061367.png)
 **ref.tr_ecoregion**
 
+https://cloud.githubusercontent.com/assets/26055877/23751170/656f63dc-04d0-11e7-9801-11d62c535a1b.png
+**ref.tr_faoarea**
+
 # Data structure
 
 The data corresponding to stock indicators, catch, aquaculture are stored in the datawg.t_eelstock_eel table.
