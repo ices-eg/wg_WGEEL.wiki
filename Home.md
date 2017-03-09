@@ -4,3 +4,4 @@
 
 
 # Data structure
+![physical diagram v1.0](https://cloud.githubusercontent.com/assets/26055877/23749736/ebdc4b8a-04c9-11e7-8b19-9e54c07002b5.PNG)
