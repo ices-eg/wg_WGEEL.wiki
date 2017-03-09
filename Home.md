@@ -9,4 +9,8 @@ The second and third are the tables for the emus. **The tr_emu_emu** table conta
 ![The tr_emusplit_ems showing divisions (in Red) in some of the emus](https://cloud.githubusercontent.com/assets/26055877/23750084/97e13cb4-04cb-11e7-8c9f-dcc1a55dad4c.png)
 
 # Data structure
+
+The data corresponding to stock indicators, catch, aquaculture are stored in the datawg.t_eelstock_eel table.
+The data corresponding to data series, e.g. time series of recruitment or silver eel production are stored in the t_dataseries_dat table.
+The description of the series themselves (site, unit, type of effort... are all stored
 ![physical diagram v1.0](https://cloud.githubusercontent.com/assets/26055877/23749736/ebdc4b8a-04c9-11e7-8b19-9e54c07002b5.PNG)
