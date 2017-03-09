@@ -7,8 +7,11 @@ Five tables can be rendered as map, as part of their postgis geometry structure.
 
 (2-3)  Eel managment unit (EMU) tables. **The tr_emu_emu** table contains a table of all eel management units (EMUs) as extracted from the wise layer. One EMU can be part of two countries (e.g. IE_Norw) in which case two lines will be present in the emu table, one for each country. Another table the **tr_emusplit_ems** adds more detail, as some EMUs can flow in two differents seas, or belong to different RBDs. For instance the Atlantic and the Mediterranean. For EU countries for which a wise layer was available, those will correspond to different lines and different polygon geometries.
 
+![Map of the emu](https://cloud.githubusercontent.com/assets/26055877/23757651/b960a066-04e7-11e7-9912-5ad9eb7a0906.png)
+**ref.tr_emu_emu**
+
 ![The tr_emusplit_ems showing divisions (in Red) in some of the emus](https://cloud.githubusercontent.com/assets/26055877/23750084/97e13cb4-04cb-11e7-8c9f-dcc1a55dad4c.png)
-**ref.tr_emu_emu and ref.tr_emusplit_ems**
+**ref.tr_emusplit_ems**
 
 (4-5) ICES Areas (or FAO codes). The **tr_faoareas** was built using ICES division level, and the **ref.tr_ices_ecoregions** is also provided as it could provide a more suitable cut for wgeel. 
 
