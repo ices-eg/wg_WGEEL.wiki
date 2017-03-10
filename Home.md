@@ -24,6 +24,7 @@ Six tables can be rendered as map, as part of their postgis geometry structure.
 (6) The series. The table contains the location of sampling, indicated as points. They can be used to perform calculations such as closest area from ICES or distance to the Sargasso (shown on the figure, see view for code)
 
 ![series according to distance to sargasso](https://cloud.githubusercontent.com/assets/26055877/23789744/74567906-057c-11e7-9086-fb854fc9dc37.png)
+
 **datawg.t_series_ser**
 
 # Data structure
